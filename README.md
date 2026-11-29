@@ -29,7 +29,7 @@
 - 블루투스 DualSense 진동, 일정·우선순위·통합과 PR 기반 협업 운영
 
 **🏆 2026 하계 모각소 장려상**<br>
-[▶ 플레이 트레일러](https://drive.google.com/file/d/13aL4C5A8cJc4hHiqXbdEsOoQpcKvt0mG/view) · [프로토타입 영상](https://drive.google.com/file/d/1MY2WfQkTSvCHqQLoKLFPLNJx8iV0jvy9/view) · [소개 저장소](https://github.com/WhySongSerious/Masterless-TombOfTheGuardian)
+[▶ 플레이 영상 (성우 해설)](https://github.com/WhySongSerious/Masterless-TombOfTheGuardian/raw/main/docs/media/Masterless_gameplay.mp4) · [소개 저장소](https://github.com/WhySongSerious/Masterless-TombOfTheGuardian)
 </td>
 <td width="50%" valign="top">
 <a href="https://www.youtube.com/watch?v=9fjjmCRjM68"><img src="assets/showcase-boxbox.gif" width="100%" alt="BoxBox 플레이: 소화기로 불 끄기"></a>
