@@ -28,6 +28,7 @@
 - 동적 밸런싱: 판 안에서는 강화학습(PPO) 보스 디렉터, 판 사이에는 로지스틱 회귀 재도전 보정
 - 블루투스 DualSense 진동, 일정·우선순위·통합과 PR 기반 협업 운영
 
+**🏆 2026-2 AJOU SOFTCON 개발부문 우수상 · 인기상**<br>
 **🏆 2026 하계 모각소 장려상**<br>
 [▶ 플레이 영상 (성우 해설)](https://github.com/WhySongSerious/Masterless-TombOfTheGuardian/raw/main/docs/media/Masterless_gameplay.mp4) · [소개 저장소](https://github.com/WhySongSerious/Masterless-TombOfTheGuardian)
 </td>
@@ -191,6 +192,7 @@ G29 휠·페달로 수원의 실제 도로를 달리며 교통법규를 익히�
 
 ## Activities & Awards
 
+- 🏆 **2026-2 AJOU SOFTCON 개발부문(미디어프로젝트) 우수상 · 인기상** — 아주대학교 AI융합교육원, 팀 SoulLike(3인) 「수호자의 무덤」 (2026.12)
 - 💻 **코딩트레이너** — 컴퓨터프로그래밍및실습, 수강생 약 50명 코드 리뷰·질문 답변·채점 보조 (2026)
 - 🎮 게임 개발 동아리 **TML 회장** — Unity·C/C++ 스터디, 팀 프로젝트, 데모데이 운영 (2026)
 - 🏆 **모각소 3회 수상** — Unity ML-Agents (2025 하계 장려상) · Unreal Engine (2025 동계 우수상) · Unity·DualSense 게임 제작 (2026 하계 장려상)
